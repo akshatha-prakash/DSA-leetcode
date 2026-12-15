@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/akshatha-prakash/DSA/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/akshatha-prakash/DSA/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/akshatha-prakash/DSA/tree/master/0728-self-dividing-numbers) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akshatha-prakash/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshatha-prakash/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/akshatha-prakash/DSA/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/akshatha-prakash/DSA/tree/master/0231-power-of-two) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akshatha-prakash/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
 | ------- |
