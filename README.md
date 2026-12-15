@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/akshatha-prakash/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/akshatha-prakash/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/akshatha-prakash/DSA/tree/master/0326-power-of-three) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/akshatha-prakash/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/akshatha-prakash/DSA/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/akshatha-prakash/DSA/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/akshatha-prakash/DSA/tree/master/0728-self-dividing-numbers) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/akshatha-prakash/DSA/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/akshatha-prakash/DSA/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/akshatha-prakash/DSA/tree/master/0171-excel-sheet-column-number) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/akshatha-prakash/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/akshatha-prakash/DSA/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/akshatha-prakash/DSA/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/akshatha-prakash/DSA/tree/master/0231-power-of-two) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/akshatha-prakash/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akshatha-prakash/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
