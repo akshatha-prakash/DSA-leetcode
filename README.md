@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/akshatha-prakash/DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/akshatha-prakash/DSA/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/akshatha-prakash/DSA/tree/master/0202-happy-number) |
 ## String
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/akshatha-prakash/DSA/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/akshatha-prakash/DSA/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshatha-prakash/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
