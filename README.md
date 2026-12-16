@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/akshatha-prakash/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/akshatha-prakash/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/akshatha-prakash/DSA/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/akshatha-prakash/DSA/tree/master/0326-power-of-three) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/akshatha-prakash/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/akshatha-prakash/DSA/tree/master/0412-fizz-buzz) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/akshatha-prakash/DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/akshatha-prakash/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akshatha-prakash/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/akshatha-prakash/DSA/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/akshatha-prakash/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/akshatha-prakash/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akshatha-prakash/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
@@ -77,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/akshatha-prakash/DSA/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 ## Newton's Method
 |  |
 | ------- |
@@ -87,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/akshatha-prakash/DSA/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/akshatha-prakash/DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/akshatha-prakash/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshatha-prakash/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -117,4 +122,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/akshatha-prakash/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akshatha-prakash/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
