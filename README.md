@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/akshatha-prakash/DSA/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/akshatha-prakash/DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/akshatha-prakash/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/akshatha-prakash/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akshatha-prakash/DSA/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/akshatha-prakash/DSA/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/akshatha-prakash/DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/akshatha-prakash/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
