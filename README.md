@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/akshatha-prakash/DSA/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/akshatha-prakash/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Floyd's Cycle Finding Algorithm
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/akshatha-prakash/DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/akshatha-prakash/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/akshatha-prakash/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshatha-prakash/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
