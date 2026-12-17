@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/akshatha-prakash/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshatha-prakash/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## String
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/akshatha-prakash/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/akshatha-prakash/DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/akshatha-prakash/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshatha-prakash/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshatha-prakash/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
@@ -132,4 +136,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/akshatha-prakash/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/akshatha-prakash/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatha-prakash/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/akshatha-prakash/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
